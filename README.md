@@ -11,7 +11,7 @@ Minimal personal portfolio for GitHub Pages.
 The Projects page links to the live AI Travel Itinerary Planner:
 
 ```text
-https://ai-travel-itinerary-planner.vercel.app
+https://ai-travel-itinerary-planner-henna.vercel.app/
 ```
 
 The site is plain HTML, CSS, and JavaScript and can be published directly with GitHub Pages.
